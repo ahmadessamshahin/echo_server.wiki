@@ -53,13 +53,8 @@
                 "code": 200, 
                 "headers": {},
                 "body": "\"{ \"message\": \"test, world\" }\"" 
-                
-            } 
-            
-        }
-    } 
-    
-}
+                } 
+            } } }
  
 #### Expected response
 
