@@ -98,13 +98,8 @@
                 "code": 200, 
                 "headers": {},
                 "body": "\"{ \"message\": \"test, world\" }\"" 
-                
-            } 
-            
-        }
-    } 
-    
-}
+                } 
+           }}}
 #### Expected response
 
     HTTP/1.1 200 OK
