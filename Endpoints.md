@@ -12,7 +12,7 @@
     HTTP/1.1 200 OK
     Content-Type: application/vnd.api+json
 
-    ```
+   
 {
   "data": [
     {
@@ -30,7 +30,6 @@
     }
   ]
 }
-```
   </markdown>
 </details>
 
@@ -43,7 +42,7 @@
     Content-Type: application/vnd.api+json
     Accept: application/vnd.api+json
 
-    ```
+    
 {
     "data": {
         "type": "endpoints",
@@ -61,7 +60,6 @@
     } 
     
 }
-```
  
 #### Expected response
 
@@ -69,7 +67,6 @@
     Location: http://example.com/greeting
     Content-Type: application/vnd.api+json
 
-    ```
 {
   "type": "endpoints",
   "id": 1,
@@ -83,7 +80,6 @@
     }
   }
 }
-```
   </markdown>
 </details>
 
@@ -96,7 +92,6 @@
     Content-Type: application/vnd.api+json
     Accept: application/vnd.api+json
 
-    ```
 {
     "data": {
         "type": "endpoints",
@@ -115,13 +110,11 @@
     } 
     
 }
-```
 #### Expected response
 
     HTTP/1.1 200 OK
     Content-Type: application/vnd.api+json
 
-    ```
 {
   "type": "endpoints",
   "id": 1,
@@ -135,7 +128,6 @@
     }
   }
 }
-```
   </markdown>
 </details>
 
