@@ -24,7 +24,7 @@
         "response": {
           "code": 200,
           "headers": {},
-          "body": "\"{ \"message\": \"test, world\" }\""
+          "body": { \"message\": \"test, world\" }
         }
       }
     }
@@ -52,7 +52,7 @@
             "response": {
                 "code": 200, 
                 "headers": {},
-                "body": "\"{ \"message\": \"test, world\" }\"" 
+                "body": { \"message\": \"test, world\" }
                 } 
             } } }
  
@@ -71,7 +71,7 @@
     "response": {
       "code": 200,
       "headers": {},
-      "body": "\"{ \"message\": \"test, world\" }\""
+      "body": { \"message\": \"test, world\" }
     }
   }
 }
@@ -97,7 +97,7 @@
             "response": {
                 "code": 200, 
                 "headers": {},
-                "body": "\"{ \"message\": \"test, world\" }\"" 
+                "body": { \"message\": \"test, world\" }
                 } 
            }}}
 #### Expected response
@@ -114,7 +114,7 @@
     "response": {
       "code": 200,
       "headers": {},
-      "body": "\"{ \"message\": \"test, world\" }\""
+      "body": { \"message\": \"test, world\" }
     }
   }
 }
